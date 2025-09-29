@@ -1,0 +1,2 @@
+# Smart-Knee-osteoarthritis-classifications-using-AI-and-Python
+Deep learning-based system for automated Knee Osteoarthritis classification using X-ray images.  Implements CNN models (Xception &amp; MobileNet) with Attention and SE blocks for accurate  classification into Normal, Osteopenia, and Osteoporosis. Includes edge detection and Joint Space Width (JSW) measurement for interpretability and medical relevance.
